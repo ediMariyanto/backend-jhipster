@@ -1,0 +1,2 @@
+kubectl create secret generic jasypt-secret \
+  --from-literal=JASYPT_ENCRYPTOR_PASSWORD=C4kr4T3ch123456!# 
